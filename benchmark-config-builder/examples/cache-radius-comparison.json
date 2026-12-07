@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "timingPreset": "standard",
+  "seedPolicy": "fixed",
+  "repeats": 1,
+  "rotate": false,
+  "gap": 30,
+  "autoSave": true,
+  "gameSeeds": ["BG3:08_qADFprGtGUY3D3632nGAGxUltQxiv5krVYJX7Jo-TUYt0OEzpZEZ1Q5HLOu_Jfkd7nAOWU"],
+  "defaults": {"mode": "data", "radius": 1, "delay": 0, "driveMode": "random", "speed": 50},
+  "cases": [
+    {"label": "Data 1km", "mode": "data", "radius": 1},
+    {"label": "Data 2km", "mode": "data", "radius": 2},
+    {"label": "Data 3km", "mode": "data", "radius": 3}
+  ]
+}

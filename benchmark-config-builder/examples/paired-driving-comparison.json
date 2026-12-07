@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "timingPreset": "quick",
+  "seedPolicy": "paired",
+  "locationRng": 20261207,
+  "region": "world",
+  "rounds": 3,
+  "repeats": 2,
+  "rotate": true,
+  "gap": 30,
+  "autoSave": true,
+  "defaults": {
+    "radius": 1,
+    "delay": 0,
+    "driveMode": "random",
+    "speed": 50,
+    "guessSeed": 1729
+  },
+  "cases": [
+    {
+      "label": "Medium stationary",
+      "mode": "data",
+      "driveMode": "stationary"
+    },
+    {
+      "label": "Medium AI driving",
+      "mode": "data",
+      "driveMode": "random"
+    }
+  ]
+}

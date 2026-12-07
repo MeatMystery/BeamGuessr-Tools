@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "timingPreset": "quick",
+  "seedPolicy": "random",
+  "locationRng": 20261207,
+  "region": "world",
+  "rounds": 3,
+  "repeats": 5,
+  "rotate": false,
+  "gap": 15,
+  "autoSave": true,
+  "defaults": {"radius": 1, "delay": 0, "driveMode": "random", "speed": 50},
+  "cases": [{"label": "Medium general performance", "mode": "data"}]
+}

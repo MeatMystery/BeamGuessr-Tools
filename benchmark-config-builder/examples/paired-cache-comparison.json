@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "timingPreset": "standard",
+  "seedPolicy": "paired",
+  "locationRng": 20261207,
+  "region": "world",
+  "rounds": 5,
+  "repeats": 2,
+  "rotate": true,
+  "gap": 30,
+  "autoSave": true,
+  "defaults": {"radius": 1, "delay": 0, "driveMode": "random", "speed": 50, "guessSeed": 1729},
+  "cases": [
+    {"label": "Off baseline", "mode": "off"},
+    {"label": "Medium 1km", "mode": "data"},
+    {"label": "High 1km", "mode": "world"}
+  ]
+}
